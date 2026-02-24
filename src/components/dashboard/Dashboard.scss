@@ -1,0 +1,30 @@
+.dashboard-statistics-card{
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    background: #0b6395 url("../../assets/images/top3bg.gif");
+    background-position: 30% 100%;
+    animation: tops-bg 45s linear infinite;
+    padding-right: 25px;
+    padding-left: 10px;
+    padding-top: 0px;
+    padding-bottom: 30px;
+    border-radius: 15px;
+}
+
+.dashboard-statistics-right{
+    text-align: right;
+    margin-top: 50px;
+}
+
+.dashboard-statistics-username{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.dashboard-statistics-created-at{
+    margin-right: 3px;
+    font-size: 12px;
+}
+
+.dashboard-statistics-coin{
+    font-size: 16px;
+}

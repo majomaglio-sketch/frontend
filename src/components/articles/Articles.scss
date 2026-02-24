@@ -1,0 +1,73 @@
+.articles-article-background{
+    border-radius: 15px;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 260px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.articles-article-background-sm{
+    border-radius: 15px;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    height: 180px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.articles-article-title{
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.articles-article-desc{
+    font-size: 14px;
+}
+
+.articles-author-box{
+    background: rgba(36,46,58,1);
+    border-radius: 50%;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    width: 87px;
+}
+
+.articles-author-author{
+    background-position: 44% 27%;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 90px;
+    overflow: hidden;
+}
+
+.articles-author-info{
+    float: right;
+    text-align: right;
+}
+
+.articles-author-name{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.articles-author-desc{
+    font-size: 15px;
+}
+
+.articles-card-comments{
+    height: 400px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.article-comment-box{
+    background: rgba(36,46,58,1);
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    padding: 20px;
+    font-size: 14px;
+}

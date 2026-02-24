@@ -1,0 +1,53 @@
+.navbar-HabbiPlus{
+    padding: 20px;
+}
+
+.navbar-logo{
+    height: 80px;
+}
+
+.navbar-section-title{
+    margin-top: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.nav-item{
+    transition: .5s ease;
+}
+
+.nav-item:hover{
+    filter: drop-shadow(0 0 0.75rem rgb(255, 255, 255));
+}
+
+.nav-link{
+    border-bottom: 3px solid transparent;
+    color: rgba(150, 152, 154, 255);
+    transition: .5s ease;
+}
+
+.nav-link:hover{
+    background-color: transparent !important;
+    border-bottom: 3px solid rgba(150, 152, 154, 255);
+    color: #fff;
+}
+
+.active{
+    background-color: transparent !important;
+    border-bottom: 3px solid rgba(150, 152, 154, 255);
+}
+
+.nav-link-discord{
+    padding: 15px;
+    width: 80px;
+    font-size: 20px;
+    color: #fff;
+}
+
+.nav-link-discord:hover{
+    background-color: #3459e6;
+}
+
+.no-deco{
+    text-decoration: none;
+}

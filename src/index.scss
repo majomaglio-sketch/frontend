@@ -1,0 +1,60 @@
+@font-face {
+    font-family: "ubuntu";
+    src: url("assets/fonts/Ubuntu.woff2") format('woff2');
+}
+
+@font-face {
+    font-family: "ubuntu";
+    src: url("assets/fonts/UbuntuBold.woff2") format('woff2');
+    font-weight: bold;
+}
+
+html {
+    height: 100%;
+}
+
+body{
+    font-family: ubuntu;
+    background: rgb(7,22,43);
+    height: 100%;
+    margin: 0;
+    background-image: url("https://cdn.discordapp.com/attachments/995088442662858824/1069121482346733589/cms.png"), linear-gradient(180deg, rgba(7,22,43,1) 0%, rgba(36,46,58,1) 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    overflow: overlay;
+}
+
+.btn-met-dark{
+    background-color: rgba(36,46,58,1);
+    transition: .5s ease;
+    color: #fff;
+}
+
+.btn-met-dark:hover{
+    background-color: rgba(7,22,43,1);
+}
+
+.card-met{
+    background-color: rgba(8, 23, 43, 255);
+    border-radius: 15px;
+}
+
+::-webkit-scrollbar {
+    width: 14px;
+}
+
+::-webkit-scrollbar-thumb {
+    border: 4px solid transparent;
+    background-clip: padding-box;
+    border-radius: 9999px;
+    background-color: hsla(0,0%,100%,.2);
+}
+
+::-webkit-scrollbar-track {
+    display: none;
+}
+
+.text-bold{
+    font-weight: bold;
+}

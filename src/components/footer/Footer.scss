@@ -1,0 +1,24 @@
+.separation-footer{
+    margin-top: 60px;
+}
+
+.footer{
+    position: fixed;
+    height: 100px;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(8, 23, 44, 0.8);
+    height: 70px;
+    padding: 20px;
+}
+
+.footer-left-side{
+    display: inline-block;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.footer-right-side{
+    display: inline-block;
+    font-size: 14px;
+}

@@ -1,0 +1,21 @@
+.modal-content{
+    border: 0px !important;
+    background: linear-gradient(180deg, rgba(7,22,43,1) 0%, rgba(36,46,58,1) 100%);
+    color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.modal-login-header{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.modal-login-header-desc{
+    font-size: 15px;
+}
+
+.modal-login-input-title{
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}

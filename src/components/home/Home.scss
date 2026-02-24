@@ -1,0 +1,74 @@
+.home-section-title{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.home-article-background{
+    border-radius: 15px;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-position: -173px -18px;
+    height: 260px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.home-article-title{
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.home-article-desc{
+    font-size: 14px;
+}
+
+.home-photo-background{
+    border-radius: 15px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 260px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    position: relative;
+}
+
+.home-photo-background-overlay{
+    position: absolute;
+    bottom: 0;
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.5);
+    transition: .5s ease;
+    opacity:0;
+    padding: 20px;
+    text-align: center;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.home-photo-background:hover .home-photo-background-overlay {
+    opacity: 1;
+}
+
+.home-photo-title{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.new-user-box{
+    background: rgba(36,46,58,1);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.new-user-user{
+    background-position: 50% 20%;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 60px;
+    overflow: hidden;
+}
+
+.home-new-users-separator{
+    margin-top: 27px;
+}
