@@ -5,7 +5,7 @@ export const PaypalInitialOptions = {
     "enable-funding": "venmo,mercadopago,credit,paylater"
 };
 
-export const WS_ENDPOINT = "wss://ws.habbiplus.com:2053/website";
+export const WS_ENDPOINT = "ws://localhost:2053/website";
 
 export const timeSince = (date: number) => {
     var seconds = Math.floor((new Date().valueOf() - new Date(date * 1000).valueOf()) / 1000);
